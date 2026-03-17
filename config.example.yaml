@@ -1,0 +1,31 @@
+# Paper-Rec Configuration
+# Copy this file to config.yaml and edit to your needs.
+
+# Language for generated briefs: zh (Chinese) | en (English)
+language: en
+
+# Absolute path to your Obsidian vault
+vault_path: /path/to/your/obsidian/vault
+
+# Directory names inside vault (will be created automatically)
+papers_dir: PaperRec/Papers
+daily_dir: PaperRec/Daily
+
+# Number of latest articles to fetch per source
+fetch_rows: 5
+
+# Your email for CrossRef polite pool (faster API, optional)
+crossref_mailto: ""
+
+# Describe your research interests for paper relevance ranking
+research_interests: |
+  Describe your research interests here.
+  Example: I study social stratification and inequality, with a focus on
+  educational inequality and intergenerational mobility. Methodologically,
+  I favor quantitative approaches, especially causal inference.
+
+# Tracked journals (use /add-journal to add)
+journals: []
+
+# Tracked scholars (use /add-scholar to add)
+scholars: []
