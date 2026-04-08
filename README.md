@@ -42,8 +42,7 @@ vault_path: /path/to/your/obsidian/vault
 
 # 你的研究兴趣（用于论文相关性排序）
 research_interests: |
-  我研究社会分层与不平等，关注教育不平等和代际流动。
-  方法上偏好因果推断和面板数据分析。
+  我的研究发现是计算社会科学. 关注的方法主要在于大数据分析(包括文本, 移动数据等), 自然语言处理, 网络分析, 机器学习, 深度学习等计算方法在社会科学中的应用. 关注的话题有opinion/political polarization, opinion dynamics, social science methodology, AI for social science, LLMs in social science, mobility segregation等
 ```
 
 ### 4. 开始使用
